@@ -1,0 +1,10 @@
+{
+  "extends": "@uilo/lint-config/tsconfig",
+  "compilerOptions": {
+    "exactOptionalPropertyTypes": false,
+    "rootDir": "src",
+    "outDir": "dist",
+    "types": []
+  },
+  "include": ["src/**/*.ts"]
+}
