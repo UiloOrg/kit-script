@@ -1,5 +1,7 @@
 # @uilo/kit-script
 
+简体中文 | [English](https://github.com/UiloOrg/kit-script/blob/main/README.en.md)
+
 动态注入外部脚本：按地址去重、可设超时、支持 `data-*` 属性与 SRI。
 
 ## 安装

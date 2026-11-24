@@ -1,5 +1,7 @@
 # @uilo/kit-script
 
+[简体中文](https://github.com/UiloOrg/kit-script/blob/main/README.md) | English
+
 Inject external scripts at runtime: deduplicates by URL, supports timeouts, `data-*` attributes and SRI.
 
 ## Install
