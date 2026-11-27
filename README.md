@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-script/blob/main/README.
 
 Inject external scripts at runtime: deduplicates by URL, supports timeouts, `data-*` attributes and SRI.
 
+- Documentation: [uilo.dev/components/kit-script](https://uilo.dev/components/kit-script)
+
 ## Install
 
 ```bash

@@ -4,6 +4,8 @@
 
 动态注入外部脚本：按地址去重、可设超时、支持 `data-*` 属性与 SRI。
 
+- 文档：[uilo.dev/zh-CN/components/kit-script](https://uilo.dev/zh-CN/components/kit-script)
+
 ## 安装
 
 ```bash
