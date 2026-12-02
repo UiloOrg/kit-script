@@ -1,10 +1,15 @@
-# @uilo/kit-script
+# Script loader @uilo/kit-script
 
 English | [简体中文](https://github.com/UiloOrg/kit-script/blob/main/README.zh-CN.md)
 
+> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
+
 Inject external scripts at runtime: deduplicates by URL, supports timeouts, `data-*` attributes and SRI.
 
-- Documentation: [uilo.dev/components/kit-script](https://uilo.dev/components/kit-script)
+- Category：Functions
+- Since：0.1.1
+- Repository：[UiloOrg/kit-script](https://github.com/UiloOrg/kit-script)
+- Documentation：[uilo.dev/components/kit-script](https://uilo.dev/components/kit-script)
 
 ## Install
 
@@ -27,3 +32,40 @@ await loadScript('https://cdn.example.com/sdk.js', {
 - Failures and timeouts clear the cache so a retry is possible; timeouts remove the script element.
 - `on*` event handler attributes are rejected to avoid script-attribute execution risks.
 - Only handles injection; business readiness checks belong to the caller.
+
+## API
+
+### Functions
+
+#### `loadScript`
+
+```ts
+loadScript(src: string, options?: LoadScriptOptions): Promise<void>
+```
+
+| Parameter  | Type                | Default | Description |
+| ---------- | ------------------- | ------- | ----------- |
+| `src`      | `string`            | —       | —           |
+| `options?` | `LoadScriptOptions` | `{}`    | —           |
+
+**Returns**：`Promise<void>`
+
+#### `clearScriptCache`
+
+```ts
+clearScriptCache(): void
+```
+
+**Returns**：`void`
+
+### Type definitions
+
+#### `LoadScriptOptions`
+
+| Field          | Type                               | Default | Description |
+| -------------- | ---------------------------------- | ------- | ----------- |
+| `timeout?`     | `number`                           | `—`     | —           |
+| `attributes?`  | `Record<string, string>`           | `—`     | —           |
+| `type?`        | `string`                           | `—`     | —           |
+| `crossOrigin?` | `'anonymous' \| 'use-credentials'` | `—`     | —           |
+| `integrity?`   | `string`                           | `—`     | —           |
