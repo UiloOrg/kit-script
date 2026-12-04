@@ -23,9 +23,11 @@
     "lint:fix": "eslint . --fix",
     "format:check": "prettier --check .",
     "test:coverage": "vitest run --coverage",
-    "test:rules": "uilo-rules index --write && uilo-rules validate && uilo-rules check-rules && uilo-rules index --check && uilo-rules check",
+    "test:rules": "uilo-rules validate && uilo-rules check-rules && uilo-rules index --check && uilo-rules check",
     "ci": "uilo-ci",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepare": "simple-git-hooks",
+    "postinstall": "uilo-rules index --write"
   },
   "devDependencies": {
     "@uilo/cli-config": "^0.1.1",
