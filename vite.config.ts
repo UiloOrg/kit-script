@@ -1,3 +1,3 @@
-import { defineLibraryConfig } from '@uilo/cli-config';
+import { defineLibraryConfig } from '@uilo/config';
 
 export default defineLibraryConfig();
