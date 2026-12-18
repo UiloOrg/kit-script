@@ -52,4 +52,36 @@ describe('loadScript', () => {
       loadScript('data:text/javascript,void 0', { attributes: { onclick: 'alert(1)' } }),
     ).rejects.toThrow('Event handler attributes are not allowed');
   });
+
+  it('写入允许的属性', async () => {
+    const src = 'data:text/javascript,void 0';
+    await loadScript(src, {
+      type: 'text/javascript',
+      attributes: { 'data-test': 'attrs', 'data-role': 'fixture' },
+    });
+    const script = document.querySelector<HTMLScriptElement>('script[data-test="attrs"]');
+    expect(script?.getAttribute('data-role')).toBe('fixture');
+    expect(script?.type).toBe('text/javascript');
+  });
+
+  it('加载失败时拒绝并清理处理器', async () => {
+    const src = 'data:text/javascript,error-test';
+    const original = document.createElement.bind(document);
+    const script = original('div') as unknown as HTMLScriptElement;
+    script.setAttribute('data-test', 'error');
+    const createElement = vi.spyOn(document, 'createElement');
+    createElement.mockImplementation(((tag: string) =>
+      tag === 'script' ? script : original(tag)) as typeof document.createElement);
+    try {
+      const promise = loadScript(src);
+      const assertion = expect(promise).rejects.toThrow(`Failed to load script: ${src}`);
+      script.onerror?.(new Event('error'));
+      await assertion;
+      expect(script.onerror).toBeNull();
+      expect(script.onload).toBeNull();
+    } finally {
+      script.remove();
+      createElement.mockRestore();
+    }
+  });
 });
