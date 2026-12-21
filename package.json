@@ -23,7 +23,7 @@
     "lint:fix": "eslint . --fix",
     "format:check": "prettier --check .",
     "test:coverage": "vitest run --coverage",
-    "test:rules": "uilo-rules index --write && uilo-rules validate && uilo-rules check-rules && uilo-rules index --check && uilo-rules check",
+    "test:rules": "uilo-rules check",
     "ci": "uilo-ci",
     "test:watch": "vitest",
     "prepare": "simple-git-hooks",
@@ -33,6 +33,10 @@
     "release": "uilo-release"
   },
   "devDependencies": {
+    "@uilo/cli-ci": "^0.1.0",
+    "@uilo/cli-publish": "^0.1.2",
+    "@uilo/cli-rules": "^0.3.0",
+    "@uilo/config": "^0.2.20",
     "@vitest/browser": "2.1.9",
     "@vitest/coverage-v8": "^2.1.8",
     "conventional-changelog": "^8.1.3",
@@ -42,11 +46,7 @@
     "prettier": "^3.4.2",
     "simple-git-hooks": "^2.11.1",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.8",
-    "@uilo/cli-publish": "^0.1.2",
-    "@uilo/config": "^0.2.12",
-    "@uilo/cli-rules": "^0.2.0",
-    "@uilo/cli-ci": "^0.1.0"
+    "vitest": "^2.1.8"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm exec lint-staged"
