@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-script/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Inject external scripts at runtime: deduplicates by URL, supports timeouts, `data-*` attributes and SRI.
 
 - Category: Functions

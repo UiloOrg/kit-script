@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-script/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 动态注入外部脚本：按地址去重、可设超时、支持 `data-*` 属性与 SRI。
 
 - 分类：函数
