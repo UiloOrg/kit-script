@@ -12,7 +12,6 @@
 动态注入外部脚本：按地址去重、可设超时、支持 `data-*` 属性与 SRI。
 
 - 分类：函数
-- 起始版本：0.1.3
 - 仓库：[UiloOrg/kit-script](https://github.com/UiloOrg/kit-script)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-script](https://uiloorg.github.io/kit/zh-CN/components/kit-script)
 

@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-script/blob/main/README.
 Inject external scripts at runtime: deduplicates by URL, supports timeouts, `data-*` attributes and SRI.
 
 - Category: Functions
-- Since: 0.1.3
 - Repository: [UiloOrg/kit-script](https://github.com/UiloOrg/kit-script)
 - Documentation: [uiloorg.github.io/kit/components/kit-script](https://uiloorg.github.io/kit/components/kit-script)
 
