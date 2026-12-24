@@ -23,7 +23,7 @@
     "lint:fix": "eslint . --fix",
     "format:check": "prettier --check .",
     "test:coverage": "vitest run --coverage",
-    "test:rules": "uilo-rules check",
+    "test:rules": "uilo-agents-md check",
     "ci": "uilo-ci",
     "test:watch": "vitest",
     "prepare": "simple-git-hooks",
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@uilo/cli-ci": "^0.1.0",
     "@uilo/cli-publish": "^0.1.2",
-    "@uilo/cli-rules": "^0.3.0",
+    "@uilo/cli-agents-md": "^0.4.3",
     "@uilo/config": "^0.2.20",
     "@vitest/browser": "2.1.9",
     "@vitest/coverage-v8": "^2.1.8",
