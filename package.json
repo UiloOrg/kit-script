@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-script",
   "version": "1.0.0",
-  "description": "Uilo 浏览器脚本注入工具",
+  "description": "Uilo browser script injection utilities",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
